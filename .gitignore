@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+*.key
+*.wav
+!/data/hello.wav
